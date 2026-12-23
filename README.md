@@ -49,10 +49,10 @@ python run.py --stage report --output runs/results
 
 `--adapter` принимает папку распакованного адаптера или ID адаптера на Hugging Face. Для базовой модели используется `--adapter none`
 
-**Добавить ссылки после публикации GitHub Release**
+Адаптеры опубликованы в [релизе adapters-v1](https://github.com/20xygen/DPO-and-GRPO/releases/tag/adapters-v1)
 
-- DPO - `dpo-adapter.zip`
-- GRPO - `grpo-adapter.zip`
+- [DPO - dpo-adapter.zip](https://github.com/20xygen/DPO-and-GRPO/releases/download/adapters-v1/dpo-adapter.zip)
+- [GRPO - grpo-adapter.zip](https://github.com/20xygen/DPO-and-GRPO/releases/download/adapters-v1/grpo-adapter.zip)
 
 Для проверки на одной T4 установите зависимости и скачайте данные по инструкции выше. Скачайте оба адаптера из релиза и распакуйте их. В примере новые ответы сохраняются в `runs/recheck`. В `--input` можно передать и подвыборку `data/test_inputs.jsonl` с теми же полями `id` и `question`
 
